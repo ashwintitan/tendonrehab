@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AshwinNoMoreHurt — Knee Rehab Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>AshwinNoMoreHurt</h1>
+    <p class="tagline">4-day/week patellar tendonitis rehab — simple checklist</p>
+  </header>
+
+  <main id="app" class="container">
+    <section class="week-controls">
+      <div>
+        <label for="week-select">Week:</label>
+        <input type="number" id="week-select" min="1" value="1">
+      </div>
+      <div>
+        <button id="reset-week">Reset Week Progress</button>
+        <button id="export">Export Progress</button>
+      </div>
+    </section>
+
+    <section id="days" class="days-column" aria-live="polite">
+      <!-- JS will render Day cards here -->
+    </section>
+
+    <section class="info">
+      <h2>About this program</h2>
+      <p>This app stores your progress locally in your browser. You can shift any day's workout forward — that action rotates all workouts from that day forward within the week.</p>
+      <h3>Clinical notes</h3>
+      <ul id="clinical-notes"></ul>
+      <p class="disclaimer">This app provides an exercise checklist only. For medical advice specific to your condition consult a physiotherapist or physician.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>Made for personal use • Stores data locally • Light, single-column layout</small>
+  </footer>
+
+<script src="app.js"></script>
+</body>
+</html>
